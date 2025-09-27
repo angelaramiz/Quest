@@ -1,0 +1,5 @@
+En el lienzo: 
+- Doble clic en un nodo para editar el título.
+- Pulsa Supr/Delete tras seleccionar un nodo para eliminarlo.
+- Arrastra desde el manejador de un nodo a otro para crear dependencia.
+- Selecciona un edge y pulsa Supr/Delete para eliminar dependencia.
